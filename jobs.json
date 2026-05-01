@@ -1,0 +1,72 @@
+[
+  {
+    "role": "Backend Developer",
+    "company_type": "Product Startup",
+    "skills": ["python", "sql", "flask", "docker", "git", "postgresql", "redis"]
+  },
+  {
+    "role": "Frontend Developer",
+    "company_type": "Agency",
+    "skills": ["react", "javascript", "html", "css", "typescript", "git", "tailwind"]
+  },
+  {
+    "role": "Full Stack Developer",
+    "company_type": "SaaS Company",
+    "skills": ["javascript", "react", "node.js", "sql", "docker", "git", "mongodb"]
+  },
+  {
+    "role": "Machine Learning Engineer",
+    "company_type": "AI Company",
+    "skills": ["python", "machine learning", "tensorflow", "pytorch", "pandas", "numpy", "sql", "git"]
+  },
+  {
+    "role": "Data Analyst",
+    "company_type": "Fintech",
+    "skills": ["python", "sql", "pandas", "data analysis", "r", "communication"]
+  },
+  {
+    "role": "Data Scientist",
+    "company_type": "Enterprise",
+    "skills": ["python", "machine learning", "sql", "pandas", "numpy", "scikit-learn", "communication"]
+  },
+  {
+    "role": "DevOps Engineer",
+    "company_type": "Cloud Provider",
+    "skills": ["linux", "docker", "kubernetes", "aws", "ci/cd", "terraform", "git", "python"]
+  },
+  {
+    "role": "Cloud Engineer",
+    "company_type": "Consulting",
+    "skills": ["aws", "azure", "docker", "kubernetes", "terraform", "python", "linux"]
+  },
+  {
+    "role": "Android Developer",
+    "company_type": "Mobile Startup",
+    "skills": ["kotlin", "java", "git", "sql", "agile"]
+  },
+  {
+    "role": "iOS Developer",
+    "company_type": "Consumer App",
+    "skills": ["swift", "git", "sql", "agile", "communication"]
+  },
+  {
+    "role": "Java Backend Developer",
+    "company_type": "Banking",
+    "skills": ["java", "spring", "sql", "mysql", "git", "agile", "docker"]
+  },
+  {
+    "role": "Django Developer",
+    "company_type": "E-Commerce",
+    "skills": ["python", "django", "sql", "postgresql", "redis", "git", "docker"]
+  },
+  {
+    "role": "NLP Engineer",
+    "company_type": "AI Research Lab",
+    "skills": ["python", "nlp", "machine learning", "pytorch", "tensorflow", "pandas", "git"]
+  },
+  {
+    "role": "Project Manager",
+    "company_type": "IT Services",
+    "skills": ["agile", "scrum", "leadership", "communication", "teamwork", "problem solving"]
+  }
+]
